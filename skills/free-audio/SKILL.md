@@ -1,6 +1,6 @@
 ---
 name: free-audio
-description: Find and download free, CC-licensed sound effects and music, and auto-generate the attribution file the licenses require. Searches Freesound, Jamendo and Wikimedia Commons through Openverse — no API key, no account, no per-generation cost. Use when the user needs a sound effect, background music, a loop, an ambience bed, a UI click, or any audio asset for a game, video, app or demo; or asks where to get royalty-free / copyright-free / CC0 audio. Triggers: "sound effect for X", "background music", "free music", "royalty-free audio", "sfx", "audio assets", "/free-audio".
+description: "Find and download free, CC-licensed sound effects and music, and auto-generate the attribution file the licenses require. Searches Freesound, Jamendo and Wikimedia Commons through Openverse — no API key, no account, no per-generation cost. Use when the user needs a sound effect, background music, a loop, an ambience bed, a UI click, or any audio asset for a game, video, app or demo, or asks where to get royalty-free, copyright-free or CC0 audio. Triggers — 'sound effect for X', 'background music', 'free music', 'royalty-free audio', 'sfx', 'audio assets', '/free-audio'."
 ---
 
 # Free audio
