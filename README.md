@@ -1,56 +1,69 @@
 # agent-skills
 
-Agent skills I use day to day, packaged for the [open agent skills ecosystem](https://skills.sh).
+[Português](README.pt-BR.md)
 
-Works with Claude Code, Cursor, Codex, Copilot, Windsurf, Gemini CLI and the other
-agents the `skills` CLI supports.
+The skills I use every day with coding agents. A skill is a folder of instructions, and
+sometimes scripts, that an agent reads when a task calls for it.
+
+They work with Claude Code, Cursor, Codex and the other agents that the
+[`skills` CLI](https://skills.sh) supports.
+
+## Install
+
+Choose from a list:
+
+```bash
+npx skills add MichaelBarney/agent-skills
+```
+
+Or install one by name:
+
+```bash
+npx skills add MichaelBarney/agent-skills --skill free-audio
+```
+
+Add `-g` to make a skill available in all your projects. To use one in Claude Code, type
+its name, such as `/free-audio`.
 
 ## Skills
 
-### `free-audio`
+### Audio
 
-Find and download free, CC-licensed **sound effects and music**, and auto-generate the
-attribution file those licenses require.
+| Skill | What it does | Language |
+|---|---|---|
+| [`free-audio`](skills/free-audio/SKILL.md) | Finds and downloads Creative Commons sound effects and music, and writes the credits file their licenses require. No API key needed. | English |
+
+### Building apps
+
+Start with `app-dev`: it gives the order of work and sends the agent to the others, so
+install this group together.
+
+| Skill | What it does | Language |
+|---|---|---|
+| [`app-dev`](skills/app-dev/SKILL.md) | Sets the order of work for creating or changing an app, and shows how to test a Mac app without sounds, windows or stolen focus. | Portuguese |
+| [`requisitos`](skills/requisitos/SKILL.md) | Maps an app's features as requirements before any code, with a script that fails when the code changes and the map doesn't. | Portuguese |
+| [`my-code-is-slop`](skills/my-code-is-slop/SKILL.md) | Applies Lauren Tan's talk [All Code Is Slop (Except Mine)](https://www.youtube.com/watch?v=O_zcc6Xl12g): turn corrections into checks, not more rules. | Portuguese |
+| [`ui`](skills/ui/SKILL.md) | Visual rules for spacing and alignment, and the UI tests that prove them. | Portuguese |
+| [`ux`](skills/ux/SKILL.md) | Drag to reorder and centered icons for the web, with ready code and tests. | Portuguese |
 
 ```bash
-npx skills add MichaelBarney/agent-skills@free-audio
+npx skills add MichaelBarney/agent-skills --skill app-dev requisitos my-code-is-slop ui ux
 ```
 
-Searches Freesound (591K sound effects), Jamendo (645K music tracks) and Wikimedia
-Commons (3.9M files) through the [Openverse](https://openverse.org) API. **No API key,
-no account, no per-generation cost** — it finds existing licensed recordings rather than
-generating audio with a paid model.
+### Improving skills
 
-```bash
-node skills/free-audio/scripts/audio.mjs search "sword swing" --sfx --cc0
-node skills/free-audio/scripts/audio.mjs get 1 3 --out ./assets/audio
-```
+| Skill | What it does | Language |
+|---|---|---|
+| [`iterate-skill`](skills/iterate-skill/SKILL.md) | Reviews the current conversation and proposes improvements to the skills it used. | Portuguese and English |
 
-`get` writes the audio plus a `CREDITS.md` and a manifest into the output folder,
-classifying every file as *attribution required*, *public domain* or *usage restricted*.
-CC BY is not free-as-in-do-whatever — it obligates you, and shipping the credits file is
-the part people forget. Re-running skips files already downloaded, so it is idempotent.
+Some skills mention others of mine that aren't published here, such as `/firestore` and
+`/prompting`. The published ones work without them.
 
-Why it exists: the audio skills already in the directory are all AI generators wrapping a
-paid API. Nothing covered the free, human-recorded, CC-licensed libraries.
+## Repository layout
 
-### App development (in Portuguese)
-
-My own rules for building apps. `app-dev` is the entry point and points to the others.
-
-| Skill | What it covers |
-|---|---|
-| `app-dev` | The order of work, and how to test a Mac app without sound, windows or stolen focus |
-| `requisitos` | Mapping features as requirements before coding, with a script that checks the map against the code |
-| `my-code-is-slop` | Code, tests and verification, after Lauren Tan's talk "All Code Is Slop (Except Mine)" |
-| `iterate-skill` | Reviewing a conversation and improving the skills it used |
-| `ui` | Visual rules and the UI tests that prove them |
-| `ux` | Drag to reorder and icons, with ready code and tests for the web |
-
-## Layout
-
-Skills live in `skills/`. `.claude/skills/` holds links to them, so Claude Code loads them when it opens this repository.
+- `skills/<name>/` holds each skill: a `SKILL.md`, plus any scripts and extra documents.
+- `.claude/skills/` links to those folders, so Claude Code loads them when you open this repository.
 
 ## License
 
-MIT
+[MIT](LICENSE). Audio you download with `free-audio` keeps its own license.

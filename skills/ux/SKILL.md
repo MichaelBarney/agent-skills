@@ -1,6 +1,6 @@
 ---
 name: ux
-description: Princípios de UX/interação, com código pronto e testes, para apps e páginas que o usuário pede (sites locais, painéis, mods). Organizada por partes; cada parte tem princípios, a implementação em lib/ e testes em testes/. Use ao invocar /ux ou /ux e o nome da parte, ao começar a interface de um projeto novo, e sempre que for implementar o que uma parte cobre, mesmo sem o /ux: arrastar para reordenar ("permita arrastar", "quero reordenar", "mudar a ordem", drag and drop) e ícones em botões, checkboxes e selos.
+description: 'Princípios de UX/interação, com código pronto e testes, para apps e páginas que o usuário pede (sites locais, painéis, mods). Organizada por partes; cada parte tem princípios, a implementação em lib/ e testes em testes/. Use ao invocar /ux ou /ux e o nome da parte, ao começar a interface de um projeto novo, e sempre que for implementar o que uma parte cobre, mesmo sem o /ux: arrastar para reordenar ("permita arrastar", "quero reordenar", "mudar a ordem", drag and drop) e ícones em botões, checkboxes e selos.'
 ---
 
 # UX
