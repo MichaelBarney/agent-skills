@@ -34,6 +34,22 @@ the part people forget. Re-running skips files already downloaded, so it is idem
 Why it exists: the audio skills already in the directory are all AI generators wrapping a
 paid API. Nothing covered the free, human-recorded, CC-licensed libraries.
 
+### App development (in Portuguese)
+
+My own rules for building apps. `app-dev` is the entry point and points to the others.
+
+| Skill | What it covers |
+|---|---|
+| `app-dev` | The order of work, and how to test a Mac app without sound, windows or stolen focus |
+| `requisitos` | Mapping features as requirements before coding, with a script that checks the map against the code |
+| `my-code-is-slop` | Code, tests and verification, after Lauren Tan's talk "All Code Is Slop (Except Mine)" |
+| `ui` | Visual rules and the UI tests that prove them |
+| `ux` | Drag to reorder and icons, with ready code and tests for the web |
+
+## Layout
+
+Skills live in `skills/`. `.claude/skills/` holds links to them, so Claude Code loads them when it opens this repository.
+
 ## License
 
 MIT
