@@ -43,6 +43,7 @@ My own rules for building apps. `app-dev` is the entry point and points to the o
 | `app-dev` | The order of work, and how to test a Mac app without sound, windows or stolen focus |
 | `requisitos` | Mapping features as requirements before coding, with a script that checks the map against the code |
 | `my-code-is-slop` | Code, tests and verification, after Lauren Tan's talk "All Code Is Slop (Except Mine)" |
+| `iterate-skill` | Reviewing a conversation and improving the skills it used |
 | `ui` | Visual rules and the UI tests that prove them |
 | `ux` | Drag to reorder and icons, with ready code and tests for the web |
 
